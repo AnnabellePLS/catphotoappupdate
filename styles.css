@@ -36,8 +36,13 @@ h1, h2, h3 {
   padding-bottom: 10px;
   text-align: center;
 }
+/*flex*/
 figcaption {
-  text-align:center;
+  display:flex;
+  flex-direction:column-reverse;
+  justify-content:center;
+  align-items:center;
+
 }
 
 /* Links */
